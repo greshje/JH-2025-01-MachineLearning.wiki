@@ -1,4 +1,10 @@
 # Links
+Modules (Canvas)<br/>
+https://jhu.instructure.com/courses/93555/modules<br/>
+<br/>
+Grades (Canvas)<br/>
+https://jhu.instructure.com/courses/93555/grades<br/>
+<br/>
 Video for introduction to Python:<br/>
 https://www.youtube.com/watch?v=RelOJOIKaTk&list=PLoROMvodv4rPP6braWoRt5UCXYZ71GZIQ&index=10<br/>
 <br/>
