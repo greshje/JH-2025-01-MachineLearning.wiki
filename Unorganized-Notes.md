@@ -20,5 +20,8 @@ https://www.anaconda.com/download<br/>
 Directions for how to set up Python environment<br/>
 https://github.com/intro-stat-learning/ISLP_labs/blob/stable/Ch02-statlearn-lab.ipynb <br/>
 <br/>
+California Open Data (indiviual level data)<br/>
+https://data.ca.gov/<br/>
+<br/>
 
 
