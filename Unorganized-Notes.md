@@ -11,6 +11,9 @@ https://www.youtube.com/watch?v=RelOJOIKaTk&list=PLoROMvodv4rPP6braWoRt5UCXYZ71G
 Web Page for the Book:<br/>
 https://www.statlearning.com/<br/>
 <br/>
+Google Colab<br/>
+https://colab.research.google.com/<br/>
+<br/>
 Install Python3 by downloading and installing Anaconda from here (Python3 is included in the Anaconda install)<br/>
 https://www.anaconda.com/download<br/>
 <br/>
